@@ -1,0 +1,57 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: system-ui;
+  width: 90%;
+  margin-inline: auto;
+  padding-block: 2rem;
+  background-color: #f4f7fb;
+}
+
+/* Parent flex container */
+.wrapper {
+  display: flex;
+  gap: 1rem;
+  background-color: #dbeafe;
+  padding: 1rem;
+  border: 3px solid #60a5fa;
+  border-radius: 12px;
+}
+
+/* Children become flex items */
+.box {
+  flex: 1;
+  background-color: #ffffff;
+  border: 3px solid #f59e0b;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.box h2 {
+  margin-bottom: 1rem;
+  background-color: #fef3c7;
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.box p {
+  margin-bottom: 1rem;
+  background-color: #ecfccb;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.box img {
+  width: 100%;
+  display: block;
+  border: 3px solid #8b5cf6;
+  border-radius: 12px;
+}

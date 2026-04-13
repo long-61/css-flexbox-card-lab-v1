@@ -1,0 +1,85 @@
+<!-- <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Card Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="box">
+        <h2>Sunset Tree</h2>
+        <p>Short paragraph.</p>
+        <img src="./images/download.jpg" alt="sunset tree" />
+      </div>
+
+      <div class="box">
+        <h2>Lazy Potato</h2>
+        <p>
+          This paragraph is a little longer so we can see how different text
+          lengths affect the layout inside the boxes.
+        </p>
+        <img src="./images/download (1).jpg" alt="lazy potato" />
+      </div>
+
+      <div class="box">
+        <h2>Happy Goldfish</h2>
+        <p>
+          This paragraph is even longer than the others. We are doing this on
+          purpose so we can study how cards behave when their content is not all
+          the same size.
+        </p>
+        <img src="./images/images (1).jpg" alt="happy goldfish" />
+      </div>
+
+      <div class="box">
+        <h2>Curious Cow</h2>
+        <p>Medium paragraph here.</p>
+        <img src="./images/images.jpg" alt="curious cow" />
+      </div>
+    </div>
+  </body>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Lab 1</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        height: 300px;
+        border: 4px solid black;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .box {
+        width: 80px;
+        height: 80px;
+        border: 2px solid black;
+        background-color: lightblue;
+        text-align: center;
+        line-height: 80px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">1</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+    </div>
+  </body>
+</html>
